@@ -71,7 +71,9 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   async function loadCatalogue() {
     try {
-      const response = await fetch("perfumes.json", { cache: "no-store" });
+      const response = await fetch("../scripts/perfumes.json", {
+        cache: "no-store",
+      });
       if (!response.ok)
         throw new Error("perfumes.json returned " + response.status);
       return await response.json();
