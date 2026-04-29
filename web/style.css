@@ -627,6 +627,55 @@ p {
   gap: 14px;
 }
 
+.perfumes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.perfume-card {
+  background: var(--surface);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow:
+    0 18px 50px rgba(60, 42, 32, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  border-radius: 24px;
+  padding: 24px;
+  gap: 18px;
+}
+
+.perfume-card-topline {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.perfume-card-title {
+  margin-bottom: 0;
+}
+
+.perfume-badge {
+  display: inline-flex;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: rgba(125, 22, 55, 0.1);
+  color: var(--primary);
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.perfume-card-copy {
+  margin-bottom: 0;
+}
+
+.perfume-meta-grid--compact {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 /* Library (saved sessions) */
 .sessions-list {
   display: grid;
@@ -763,6 +812,10 @@ p {
 
   .perfume-layout,
   .perfume-meta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .perfumes-grid {
     grid-template-columns: 1fr;
   }
 
