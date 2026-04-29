@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Finder | MixMist</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo">MixMist</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="finder.html">AI Finder</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="finder-hero">
+        <p class="eyebrow">AI scent atelier</p>
+        <h1>Discover Your Signature</h1>
+        <p class="finder-intro">
+          Tell us a bit about what you love, one choice at a time, and we’ll
+          build a profile the AI can reuse later.
+        </p>
+      </section>
+
+      <div class="finder-card">
+        <div class="wizard-meta">
+          <div>
+            <p class="wizard-label">Form session</p>
+            <p id="sessionId" class="wizard-id">Generating ID...</p>
+          </div>
+          <div class="wizard-progress-wrap" aria-hidden="true">
+            <div class="wizard-progress-track">
+              <div id="wizardProgressBar" class="wizard-progress-bar"></div>
+            </div>
+            <p id="wizardProgressText" class="wizard-progress-text">Step 1 of 5</p>
+          </div>
+        </div>
+
+        <form id="scentForm">
+          <section class="wizard-step is-active" data-step="0">
+            <fieldset class="form-group choice-group">
+              <legend>Base notes</legend>
+              <div class="choice-grid choice-grid--compact" role="radiogroup" aria-label="Base notes">
+                <label class="choice-card choice-card--compact">
+                  <input type="radio" name="baseNotes" value="vanilla" checked />
+                  <span class="choice-title">Vanilla</span>
+                  <span class="choice-copy">Warm, creamy, and comforting.</span>
+                </label>
+                <label class="choice-card choice-card--compact">
+                  <input type="radio" name="baseNotes" value="amber" />
+                  <span class="choice-title">Amber</span>
+                  <span class="choice-copy">Rich, resinous, and smooth.</span>
+                </label>
+                <label class="choice-card choice-card--compact">
+                  <input type="radio" name="baseNotes" value="musk" />
+                  <span class="choice-title">Musk</span>
+                  <span class="choice-copy">Soft, clean, and skin-like.</span>
+                </label>
+              </div>
+            </fieldset>
+          </section>
+
+          <section class="wizard-step" data-step="1" hidden>
+            <fieldset class="form-group choice-group">
+              <legend>Heart notes</legend>
+              <div class="choice-grid choice-grid--compact" role="radiogroup" aria-label="Heart notes">
+                <label class="choice-card choice-card--compact">
+                  <input type="radio" name="heartNotes" value="floral" checked />
+                  <span class="choice-title">Floral</span>
+                  <span class="choice-copy">Petal-forward and romantic.</span>
+                </label>
+                <label class="choice-card choice-card--compact">
+                  <input type="radio" name="heartNotes" value="spicy" />
+                  <span class="choice-title">Spicy</span>
+                  <span class="choice-copy">Warm, vibrant, and magnetic.</span>
+                </label>
+                <label class="choice-card choice-card--compact">
+                  <input type="radio" name="heartNotes" value="herbal" />
+                  <span class="choice-title">Herbal</span>
+                  <span class="choice-copy">Green, crisp, and modern.</span>
+                </label>
+              </div>
+            </fieldset>
+          </section>
+
+          <section class="wizard-step" data-step="2" hidden>
+            <fieldset class="form-group choice-group">
+              <legend>Top notes</legend>
+              <div class="choice-grid choice-grid--compact" role="radiogroup" aria-label="Top notes">
+                <label class="choice-card choice-card--compact">
+                  <input type="radio" name="topNotes" value="citrus" checked />
+                  <span class="choice-title">Citrus</span>
+                  <span class="choice-copy">Bright, energetic, and fresh.</span>
+                </label>
+                <label class="choice-card choice-card--compact">
+                  <input type="radio" name="topNotes" value="fresh" />
+                  <span class="choice-title">Fresh</span>
+                  <span class="choice-copy">Clean, airy, and uplifting.</span>
+                </label>
+                <label class="choice-card choice-card--compact">
+                  <input type="radio" name="topNotes" value="green" />
+                  <span class="choice-title">Green</span>
+                  <span class="choice-copy">Leafy, natural, and cool.</span>
+                </label>
+              </div>
+            </fieldset>
+          </section>
+
+          <section class="wizard-step" data-step="3" hidden>
+            <fieldset class="form-group choice-group">
+              <legend>Preferred environment</legend>
+              <div class="choice-grid choice-grid--compact" role="radiogroup" aria-label="Environment">
+                <label class="choice-card choice-card--compact">
+                  <input type="radio" name="environment" value="summer" checked />
+                  <span class="choice-title">Summer</span>
+                  <span class="choice-copy">Warm air, sunlit and open.</span>
+                </label>
+                <label class="choice-card choice-card--compact">
+                  <input type="radio" name="environment" value="winter" />
+                  <span class="choice-title">Winter</span>
+                  <span class="choice-copy">Cool, crisp, and cozy.</span>
+                </label>
+                <label class="choice-card choice-card--compact">
+                  <input type="radio" name="environment" value="fall" />
+                  <span class="choice-title">Fall</span>
+                  <span class="choice-copy">Dry woods, amber light, and depth.</span>
+                </label>
+                <label class="choice-card choice-card--compact">
+                  <input type="radio" name="environment" value="spring" />
+                  <span class="choice-title">Spring</span>
+                  <span class="choice-copy">Fresh blooms and soft renewal.</span>
+                </label>
+              </div>
+            </fieldset>
+          </section>
+
+          <section class="wizard-step" data-step="4" hidden>
+            <fieldset class="form-group choice-group">
+              <legend>Occasion</legend>
+              <div class="choice-grid choice-grid--compact" role="radiogroup" aria-label="Occasion">
+                <label class="choice-card choice-card--compact">
+                  <input type="radio" name="occasion" value="date-night" checked />
+                  <span class="choice-title">Date Night</span>
+                  <span class="choice-copy">Intimate, polished, and memorable.</span>
+                </label>
+                <label class="choice-card choice-card--compact">
+                  <input type="radio" name="occasion" value="gym" />
+                  <span class="choice-title">Gym</span>
+                  <span class="choice-copy">Light, fresh, and clean.</span>
+                </label>
+                <label class="choice-card choice-card--compact">
+                  <input type="radio" name="occasion" value="casual" />
+                  <span class="choice-title">Casual</span>
+                  <span class="choice-copy">Everyday work or school wear.</span>
+                </label>
+                <label class="choice-card choice-card--compact">
+                  <input type="radio" name="occasion" value="other" />
+                  <span class="choice-title">Other</span>
+                  <span class="choice-copy">A custom setting of your choice.</span>
+                </label>
+              </div>
+            </fieldset>
+          </section>
+
+          <div class="wizard-actions">
+            <button type="button" id="backButton" class="btn-secondary" hidden>Back</button>
+            <button type="button" id="nextButton" class="btn-primary">Next</button>
+            <button type="submit" id="submitButton" class="btn-primary" hidden>Save Preferences</button>
+          </div>
+        </form>
+
+        <div id="results" class="results-panel" hidden>
+          <p class="results-label">Your MixMist profile</p>
+          <h3>Signature blend ready</h3>
+          <p id="ai-output" class="results-copy"></p>
+        </div>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,343 @@
+/* style.css */
+:root {
+  /* Color Palette */
+  --bg-color: #f4efe8;
+  --surface: rgba(255, 255, 255, 0.75);
+  --surface-strong: #ffffff;
+  --primary: #7d1637;
+  --accent: #226b57;
+  --accent-strong: #114336;
+  --highlight: #c58b4e;
+  --text-main: #2e2a28;
+  --text-light: #6d635c;
+  --border-soft: rgba(69, 52, 45, 0.12);
+
+  /* Typography */
+  --font-stack:
+    "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-stack);
+  background:
+    radial-gradient(circle at top left, rgba(197, 139, 78, 0.18), transparent 34%),
+    radial-gradient(circle at top right, rgba(125, 22, 55, 0.12), transparent 32%),
+    linear-gradient(180deg, #f8f3ec 0%, var(--bg-color) 100%);
+  color: var(--text-main);
+  line-height: 1.6;
+  padding: 0 24px 48px;
+  min-height: 100vh;
+}
+
+/* Navigation */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  max-width: 1000px;
+  margin: 0 auto;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--text-main);
+  margin-left: 20px;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+/* Main Content Layout */
+main {
+  max-width: 1000px;
+  margin: 56px auto 0;
+  min-height: 60vh;
+}
+
+/* Typography elements */
+h1 {
+  font-size: 3rem;
+  font-weight: 600;
+  letter-spacing: -1px;
+  margin-bottom: 20px;
+  color: #2c2623;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+h3 {
+  font-size: 1.2rem;
+  line-height: 1.2;
+}
+
+p {
+  font-size: 1.1rem;
+  color: var(--text-light);
+  margin-bottom: 30px;
+  max-width: 600px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  color: var(--primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 26px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.6;
+}
+
+.finder-hero {
+  margin-bottom: 28px;
+}
+
+.finder-intro {
+  font-size: 1.15rem;
+  max-width: 680px;
+}
+
+/* Buttons */
+.btn-primary {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  color: #fff;
+  padding: 16px 28px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    filter 0.2s ease;
+  box-shadow: 0 14px 28px rgba(17, 67, 54, 0.18);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.02);
+}
+
+/* Finder Form Styles */
+.finder-card {
+  background: var(--surface);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  padding: 34px;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow:
+    0 18px 50px rgba(60, 42, 32, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  margin-top: 20px;
+}
+
+.form-group {
+  margin-bottom: 26px;
+}
+
+.choice-group {
+  border: 0;
+  padding: 0;
+  margin: 0 0 26px;
+}
+
+.choice-group legend {
+  display: block;
+  margin-bottom: 14px;
+  font-weight: 600;
+  color: var(--text-main);
+  font-size: 1rem;
+}
+
+.choice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.choice-grid--compact {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.choice-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  min-height: 144px;
+  padding: 22px 22px 18px;
+  border-radius: 18px;
+  border: 1px solid var(--border-soft);
+  background: rgba(255, 255, 255, 0.78);
+  box-shadow: 0 8px 22px rgba(65, 45, 36, 0.04);
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.choice-card--compact {
+  min-height: 116px;
+}
+
+.choice-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(125, 22, 55, 0.25);
+  box-shadow: 0 14px 30px rgba(65, 45, 36, 0.08);
+}
+
+.choice-card input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.choice-card input:checked + .choice-title,
+.choice-card input:checked + .choice-title + .choice-copy {
+  color: inherit;
+}
+
+.choice-card:has(input:checked) {
+  border-color: rgba(125, 22, 55, 0.45);
+  background: linear-gradient(180deg, rgba(125, 22, 55, 0.08), rgba(255, 255, 255, 0.92));
+  box-shadow: 0 16px 32px rgba(125, 22, 55, 0.12);
+}
+
+.choice-card:has(input:checked)::after {
+  content: "Selected";
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: rgba(125, 22, 55, 0.12);
+  color: var(--primary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.choice-title {
+  display: block;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.choice-copy {
+  display: block;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--text-light);
+  max-width: 100%;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.form-group select,
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-family: var(--font-stack);
+}
+
+.results-panel {
+  margin-top: 28px;
+  padding: 22px 22px 18px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(125, 22, 55, 0.09), rgba(34, 107, 87, 0.08));
+  border: 1px solid rgba(125, 22, 55, 0.14);
+}
+
+.results-label {
+  margin-bottom: 8px;
+  color: var(--primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.results-panel h3 {
+  margin-bottom: 8px;
+}
+
+.results-copy {
+  margin-bottom: 0;
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.2rem;
+  }
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  nav a {
+    margin: 0 10px;
+  }
+
+  .finder-card {
+    padding: 24px;
+    border-radius: 20px;
+  }
+
+  .choice-grid,
+  .choice-grid--compact {
+    grid-template-columns: 1fr;
+  }
+
+  .choice-card {
+    min-height: auto;
+  }
+}
