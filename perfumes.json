@@ -1,0 +1,162 @@
+[
+  {
+    "id": "fm-001",
+    "name": "Blue Horizon",
+    "house": "Designer",
+    "brand": "Maison Atelier",
+    "link": "https://example.com/perfumes/blue-horizon",
+    "concentration": "Eau de Parfum",
+    "description": "A bright, polished citrus-woods composition built for clean daytime wear.",
+    "notes": {
+      "top": ["bergamot", "grapefruit", "aquatic accord"],
+      "heart": ["neroli", "lavender", "white tea"],
+      "base": ["cedarwood", "musk", "amber"],
+      "key": ["fresh", "airy", "clean"]
+    },
+    "bestFor": {
+      "seasons": ["summer", "spring"],
+      "occasions": ["casual", "gym"],
+      "environments": ["summer", "spring"]
+    }
+  },
+  {
+    "id": "fm-002",
+    "name": "Velvet Ember",
+    "house": "Niche",
+    "brand": "Atelier Nocturne",
+    "link": "https://example.com/perfumes/velvet-ember",
+    "concentration": "Extrait de Parfum",
+    "description": "A sensual amber-floral with a dark, elegant trail and luxurious depth.",
+    "notes": {
+      "top": ["pink pepper", "bergamot", "saffron"],
+      "heart": ["rose", "jasmine", "orris"],
+      "base": ["amber", "vanilla", "patchouli"],
+      "key": ["spicy", "rich", "intimate"]
+    },
+    "bestFor": {
+      "seasons": ["fall", "winter"],
+      "occasions": ["date-night", "other"],
+      "environments": ["winter", "fall"]
+    }
+  },
+  {
+    "id": "fm-003",
+    "name": "Green Linen",
+    "house": "Designer",
+    "brand": "Aurelia Fragrance",
+    "link": "https://example.com/perfumes/green-linen",
+    "concentration": "Eau de Toilette",
+    "description": "A crisp herbal-green scent that feels relaxed, polished, and easy to wear.",
+    "notes": {
+      "top": ["green apple", "mint", "lemon"],
+      "heart": ["violet leaf", "sage", "geranium"],
+      "base": ["musk", "vetiver", "soft woods"],
+      "key": ["green", "fresh", "casual"]
+    },
+    "bestFor": {
+      "seasons": ["spring", "summer"],
+      "occasions": ["casual", "gym"],
+      "environments": ["spring", "summer"]
+    }
+  },
+  {
+    "id": "fm-004",
+    "name": "Moonlit Iris",
+    "house": "Niche",
+    "brand": "Maison Solstice",
+    "link": "https://example.com/perfumes/moonlit-iris",
+    "concentration": "Parfum",
+    "description": "A smooth iris and musk blend with a soft, refined powdery finish.",
+    "notes": {
+      "top": ["aldehydes", "pear", "white pepper"],
+      "heart": ["iris", "violet", "jasmine"],
+      "base": ["musk", "sandalwood", "amber"],
+      "key": ["soft", "elegant", "powdery"]
+    },
+    "bestFor": {
+      "seasons": ["fall", "winter", "spring"],
+      "occasions": ["date-night", "casual"],
+      "environments": ["fall", "winter", "spring"]
+    }
+  },
+  {
+    "id": "fm-005",
+    "name": "Coastal Resin",
+    "house": "Designer",
+    "brand": "Northlight Parfums",
+    "link": "https://example.com/perfumes/coastal-resin",
+    "concentration": "Eau de Parfum",
+    "description": "A salty woods fragrance with amber warmth and a calm oceanic character.",
+    "notes": {
+      "top": ["sea salt", "bergamot", "pine needle"],
+      "heart": ["cypress", "lavender", "sage"],
+      "base": ["driftwood", "amber", "musk"],
+      "key": ["aquatic", "woody", "fresh"]
+    },
+    "bestFor": {
+      "seasons": ["summer", "spring"],
+      "occasions": ["casual", "other"],
+      "environments": ["summer", "spring"]
+    }
+  },
+  {
+    "id": "fm-006",
+    "name": "Noir Coffee",
+    "house": "Niche",
+    "brand": "Caffe Nero Atelier",
+    "link": "https://example.com/perfumes/noir-coffee",
+    "concentration": "Extrait de Parfum",
+    "description": "A rich coffee-gourmand composition with resin and vanilla depth.",
+    "notes": {
+      "top": ["cardamom", "pink pepper", "bergamot"],
+      "heart": ["coffee", "cocoa", "heliotrope"],
+      "base": ["vanilla", "tonka bean", "cedarwood"],
+      "key": ["gourmand", "dark", "cozy"]
+    },
+    "bestFor": {
+      "seasons": ["fall", "winter"],
+      "occasions": ["date-night", "other"],
+      "environments": ["fall", "winter"]
+    }
+  },
+  {
+    "id": "fm-007",
+    "name": "Solar Bloom",
+    "house": "Designer",
+    "brand": "Verde Lumiere",
+    "link": "https://example.com/perfumes/solar-bloom",
+    "concentration": "Eau de Parfum",
+    "description": "A radiant floral-citrus fragrance with a sunny, uplifting energy.",
+    "notes": {
+      "top": ["mandarin", "lemon", "peach"],
+      "heart": ["jasmine", "orange blossom", "rose"],
+      "base": ["musk", "amber", "cashmere wood"],
+      "key": ["floral", "bright", "uplifting"]
+    },
+    "bestFor": {
+      "seasons": ["spring", "summer"],
+      "occasions": ["date-night", "casual"],
+      "environments": ["spring", "summer"]
+    }
+  },
+  {
+    "id": "fm-008",
+    "name": "Forest Atelier",
+    "house": "Niche",
+    "brand": "Moss & Resin Co.",
+    "link": "https://example.com/perfumes/forest-atelier",
+    "concentration": "Parfum",
+    "description": "A deep green woods scent with moss, spice, and a smooth earthy trail.",
+    "notes": {
+      "top": ["juniper", "bergamot", "sage"],
+      "heart": ["fir balsam", "clary sage", "cedar"],
+      "base": ["oakmoss", "vetiver", "amber"],
+      "key": ["woody", "green", "earthy"]
+    },
+    "bestFor": {
+      "seasons": ["fall", "winter", "spring"],
+      "occasions": ["casual", "other"],
+      "environments": ["fall", "winter", "spring"]
+    }
+  }
+]

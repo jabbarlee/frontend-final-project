@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perfume Match | MixMist</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo">MixMist</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="finder.html">Finder</a>
+        <a href="perfume.html">Perfume Match</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="finder-hero">
+        <p class="eyebrow">Perfume results</p>
+        <h1>Your matched fragrance</h1>
+        <p class="finder-intro">
+          Your saved scent profile is matched against the catalogue to surface
+          the most appropriate perfume, not just the closest exact match.
+        </p>
+      </section>
+
+      <div class="perfume-layout">
+        <aside class="selection-panel">
+          <p class="panel-label">Saved profile</p>
+          <h2 class="selection-title">Your preferences</h2>
+          <div id="sessionBadge" class="session-pill">Loading session...</div>
+          <ul id="selectionList" class="selection-list"></ul>
+        </aside>
+
+        <section class="recommendation-panel">
+          <p class="panel-label">Recommended perfume</p>
+          <h2 class="recommendation-title">Best fit from the catalogue</h2>
+
+          <div id="featuredPerfume" class="featured-perfume"></div>
+
+          <p class="panel-label">Other strong matches</p>
+          <div id="recommendationList" class="recommendation-list"></div>
+          <div
+            style="
+              margin-top: 18px;
+              display: flex;
+              gap: 12px;
+              align-items: center;
+            "
+          >
+            <label style="font-weight: 600; color: var(--text-main)"
+              >Debug:</label
+            >
+            <button id="debugToggle" class="btn-secondary">
+              Show match details
+            </button>
+          </div>
+
+          <div id="debugPanel" style="display: none; margin-top: 12px">
+            <h3 style="margin-top: 0">Match details</h3>
+            <pre
+              id="debugOutput"
+              style="
+                white-space: pre-wrap;
+                background: rgba(255, 255, 255, 0.85);
+                padding: 12px;
+                border-radius: 8px;
+                border: 1px solid var(--border-soft);
+                max-height: 300px;
+                overflow: auto;
+              "
+            ></pre>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <script src="storage.js"></script>
+    <script src="perfume.js"></script>
+  </body>
+</html>

@@ -132,27 +132,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
       persistSession({ status: "complete" });
 
-      const baseNotes = noteCopy[answers.baseNotes] || "Base notes";
-      const heartNotes = noteCopy[answers.heartNotes] || "Heart notes";
-      const topNotes = noteCopy[answers.topNotes] || "Top notes";
-      const environment = noteCopy[answers.environment] || "Environment";
-      const occasion = noteCopy[answers.occasion] || "Occasion";
-
       resultsDiv.hidden = false;
       aiOutput.textContent = "Analyzing your scent profile...";
       aiOutput.style.color = "var(--text-light)";
 
       setTimeout(() => {
-        aiOutput.style.color = "var(--accent)";
-        aiOutput.innerHTML = `
-                  <strong>Session ID:</strong> ${profile.id}<br><br>
-                  <strong>Base:</strong> ${baseNotes}<br>
-                  <strong>Heart:</strong> ${heartNotes}<br>
-                  <strong>Top:</strong> ${topNotes}<br>
-                  <strong>Environment:</strong> ${environment}<br>
-                  <strong>Occasion:</strong> ${occasion}
-                `;
-      }, 1500);
+        window.location.href = `perfume.html?sessionId=${encodeURIComponent(profile.id)}`;
+      }, 1000);
     });
 
     updateProgress();
