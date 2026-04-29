@@ -1,8 +1,8 @@
-const MIXMIST_STORAGE_KEY = 'mixmist:scentSessions';
+const MIXMIST_STORAGE_KEY = "mixmist:scentSessions";
 
 function readSessions() {
   try {
-    return JSON.parse(localStorage.getItem(MIXMIST_STORAGE_KEY) || '{}');
+    return JSON.parse(localStorage.getItem(MIXMIST_STORAGE_KEY) || "{}");
   } catch {
     return {};
   }
@@ -17,7 +17,7 @@ function createSession() {
   const sessions = readSessions();
   sessions[id] = {
     id,
-    status: 'draft',
+    status: "draft",
     createdAt: new Date().toISOString(),
     updatedAt: new Date().toISOString(),
     currentStep: 0,

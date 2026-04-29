@@ -35,7 +35,9 @@
             <div class="wizard-progress-track">
               <div id="wizardProgressBar" class="wizard-progress-bar"></div>
             </div>
-            <p id="wizardProgressText" class="wizard-progress-text">Step 1 of 5</p>
+            <p id="wizardProgressText" class="wizard-progress-text">
+              Step 1 of 5
+            </p>
           </div>
         </div>
 
@@ -43,9 +45,18 @@
           <section class="wizard-step is-active" data-step="0">
             <fieldset class="form-group choice-group">
               <legend>Base notes</legend>
-              <div class="choice-grid choice-grid--compact" role="radiogroup" aria-label="Base notes">
+              <div
+                class="choice-grid choice-grid--compact"
+                role="radiogroup"
+                aria-label="Base notes"
+              >
                 <label class="choice-card choice-card--compact">
-                  <input type="radio" name="baseNotes" value="vanilla" checked />
+                  <input
+                    type="radio"
+                    name="baseNotes"
+                    value="vanilla"
+                    checked
+                  />
                   <span class="choice-title">Vanilla</span>
                   <span class="choice-copy">Warm, creamy, and comforting.</span>
                 </label>
@@ -66,9 +77,18 @@
           <section class="wizard-step" data-step="1" hidden>
             <fieldset class="form-group choice-group">
               <legend>Heart notes</legend>
-              <div class="choice-grid choice-grid--compact" role="radiogroup" aria-label="Heart notes">
+              <div
+                class="choice-grid choice-grid--compact"
+                role="radiogroup"
+                aria-label="Heart notes"
+              >
                 <label class="choice-card choice-card--compact">
-                  <input type="radio" name="heartNotes" value="floral" checked />
+                  <input
+                    type="radio"
+                    name="heartNotes"
+                    value="floral"
+                    checked
+                  />
                   <span class="choice-title">Floral</span>
                   <span class="choice-copy">Petal-forward and romantic.</span>
                 </label>
@@ -89,7 +109,11 @@
           <section class="wizard-step" data-step="2" hidden>
             <fieldset class="form-group choice-group">
               <legend>Top notes</legend>
-              <div class="choice-grid choice-grid--compact" role="radiogroup" aria-label="Top notes">
+              <div
+                class="choice-grid choice-grid--compact"
+                role="radiogroup"
+                aria-label="Top notes"
+              >
                 <label class="choice-card choice-card--compact">
                   <input type="radio" name="topNotes" value="citrus" checked />
                   <span class="choice-title">Citrus</span>
@@ -112,9 +136,18 @@
           <section class="wizard-step" data-step="3" hidden>
             <fieldset class="form-group choice-group">
               <legend>Preferred environment</legend>
-              <div class="choice-grid choice-grid--compact" role="radiogroup" aria-label="Environment">
+              <div
+                class="choice-grid choice-grid--compact"
+                role="radiogroup"
+                aria-label="Environment"
+              >
                 <label class="choice-card choice-card--compact">
-                  <input type="radio" name="environment" value="summer" checked />
+                  <input
+                    type="radio"
+                    name="environment"
+                    value="summer"
+                    checked
+                  />
                   <span class="choice-title">Summer</span>
                   <span class="choice-copy">Warm air, sunlit and open.</span>
                 </label>
@@ -126,12 +159,16 @@
                 <label class="choice-card choice-card--compact">
                   <input type="radio" name="environment" value="fall" />
                   <span class="choice-title">Fall</span>
-                  <span class="choice-copy">Dry woods, amber light, and depth.</span>
+                  <span class="choice-copy"
+                    >Dry woods, amber light, and depth.</span
+                  >
                 </label>
                 <label class="choice-card choice-card--compact">
                   <input type="radio" name="environment" value="spring" />
                   <span class="choice-title">Spring</span>
-                  <span class="choice-copy">Fresh blooms and soft renewal.</span>
+                  <span class="choice-copy"
+                    >Fresh blooms and soft renewal.</span
+                  >
                 </label>
               </div>
             </fieldset>
@@ -140,11 +177,22 @@
           <section class="wizard-step" data-step="4" hidden>
             <fieldset class="form-group choice-group">
               <legend>Occasion</legend>
-              <div class="choice-grid choice-grid--compact" role="radiogroup" aria-label="Occasion">
+              <div
+                class="choice-grid choice-grid--compact"
+                role="radiogroup"
+                aria-label="Occasion"
+              >
                 <label class="choice-card choice-card--compact">
-                  <input type="radio" name="occasion" value="date-night" checked />
+                  <input
+                    type="radio"
+                    name="occasion"
+                    value="date-night"
+                    checked
+                  />
                   <span class="choice-title">Date Night</span>
-                  <span class="choice-copy">Intimate, polished, and memorable.</span>
+                  <span class="choice-copy"
+                    >Intimate, polished, and memorable.</span
+                  >
                 </label>
                 <label class="choice-card choice-card--compact">
                   <input type="radio" name="occasion" value="gym" />
@@ -159,16 +207,24 @@
                 <label class="choice-card choice-card--compact">
                   <input type="radio" name="occasion" value="other" />
                   <span class="choice-title">Other</span>
-                  <span class="choice-copy">A custom setting of your choice.</span>
+                  <span class="choice-copy"
+                    >A custom setting of your choice.</span
+                  >
                 </label>
               </div>
             </fieldset>
           </section>
 
           <div class="wizard-actions">
-            <button type="button" id="backButton" class="btn-secondary" hidden>Back</button>
-            <button type="button" id="nextButton" class="btn-primary">Next</button>
-            <button type="submit" id="submitButton" class="btn-primary" hidden>Save Preferences</button>
+            <button type="button" id="backButton" class="btn-secondary" hidden>
+              Back
+            </button>
+            <button type="button" id="nextButton" class="btn-primary">
+              Next
+            </button>
+            <button type="submit" id="submitButton" class="btn-primary" hidden>
+              Save Preferences
+            </button>
           </div>
         </form>
 
