@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Library | MixMist</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="index.html" class="logo">MixMist</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="finder.html">Finder</a>
+        <a href="library.html">Library</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="finder-hero">
+        <p class="eyebrow">Library</p>
+        <h1>Your saved scent sessions</h1>
+        <p class="finder-intro">
+          These are your previously-created scent profiles. Click a session to
+          view its results or resume the form.
+        </p>
+      </section>
+
+      <section class="library-listing">
+        <div id="sessionsList" class="sessions-list">Loading sessions...</div>
+      </section>
+    </main>
+
+    <script src="storage.js"></script>
+    <script src="library.js"></script>
+  </body>
+</html>

@@ -627,6 +627,64 @@ p {
   gap: 14px;
 }
 
+/* Library (saved sessions) */
+.sessions-list {
+  display: grid;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.session-card {
+  padding: 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid var(--border-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.session-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.session-meta {
+  color: var(--text-light);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.session-answers {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 14px;
+  margin: 0;
+  padding: 0;
+}
+
+.session-answers li {
+  color: var(--text-main);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.session-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.empty {
+  color: var(--text-light);
+  padding: 22px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 12px;
+}
+
 .recommendation-card {
   padding: 16px 18px;
   border-radius: 18px;
