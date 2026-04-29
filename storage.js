@@ -1,4 +1,16 @@
 const MIXMIST_STORAGE_KEY = "mixmist:scentSessions";
+const memorySessions = {};
+
+function canUseLocalStorage() {
+  try {
+    const testKey = "__mixmist_test__";
+    localStorage.setItem(testKey, "1");
+    localStorage.removeItem(testKey);
+    return true;
+  } catch {
+    return false;
+  }
+}
 
 function readSessions() {
   try {
@@ -9,12 +21,22 @@ function readSessions() {
 }
 
 function writeSessions(sessions) {
-  localStorage.setItem(MIXMIST_STORAGE_KEY, JSON.stringify(sessions));
+  if (canUseLocalStorage()) {
+    localStorage.setItem(MIXMIST_STORAGE_KEY, JSON.stringify(sessions));
+    return;
+  }
+
+  Object.keys(memorySessions).forEach((key) => delete memorySessions[key]);
+  Object.assign(memorySessions, sessions);
+}
+
+function getStoredSessions() {
+  return canUseLocalStorage() ? readSessions() : memorySessions;
 }
 
 function createSession() {
   const id = `mm-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
-  const sessions = readSessions();
+  const sessions = getStoredSessions();
   sessions[id] = {
     id,
     status: "draft",
@@ -28,11 +50,11 @@ function createSession() {
 }
 
 function getSession(id) {
-  return readSessions()[id] || null;
+  return getStoredSessions()[id] || null;
 }
 
 function saveSession(session) {
-  const sessions = readSessions();
+  const sessions = getStoredSessions();
   sessions[session.id] = {
     ...session,
     updatedAt: new Date().toISOString(),
@@ -42,7 +64,7 @@ function saveSession(session) {
 }
 
 function getAllSessions() {
-  return readSessions();
+  return getStoredSessions();
 }
 
 window.MixMistScentStorage = {
